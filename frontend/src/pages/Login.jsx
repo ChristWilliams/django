@@ -2,7 +2,7 @@ import React from "react";
 import Form from "../components/form";
 
 function Login() {
-    return <Form route="/api/user/token/" method="login"/>
+    return <Form route="/api/token/" method="login"/>
 }
 
 export default Login;

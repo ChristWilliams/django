@@ -14,7 +14,7 @@ function Form({route, method}){
 
     const handleSubmit = async (e) => {
         setLoading(true);
-        e.preventDefault(s)
+        e.preventDefault()
 
         try {
             const res = await api.post(route, {username, password})
